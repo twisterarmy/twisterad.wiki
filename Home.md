@@ -1,8 +1,5 @@
 # twisterad
 
-![Build](https://github.com/twisterarmy/twisterad/actions/workflows/build.yml/badge.svg)
-[![crates.io](https://img.shields.io/crates/v/twisterad.svg)](https://crates.io/crates/twisterad)
-
 Lightweight, in-memory CLI tool & daemon to rotate multiple [twister](https://github.com/twisterarmy/twister-core) ads on single worker,
 through modified [Bitcoin Core JSON-RPC API](https://github.com/twisterarmy/rust-twistercore-rpc) library.
 
