@@ -73,8 +73,3 @@ On change `config.json`:
 ``` bash
 systemctl restart twisterad
 ```
-
-## Notes
-
-* after launch, `twisterad` listens for the `twisterd` connection to be established, and then begins rotation according to the configuration and startup arguments
-* when `twisterd` connection is lost, `twisterad` will wait for reconnection and continue rotation from the previous memory state. It could be also useful for the desktop users, who running their `twisterd` nodes periodically
