@@ -6,7 +6,7 @@
 Lightweight, in-memory CLI tool & daemon to rotate multiple [twister](https://github.com/twisterarmy/twister-core) ads on single worker,
 through modified [Bitcoin Core JSON-RPC API](https://github.com/twisterarmy/rust-twistercore-rpc) library.
 
-## Usage cases
+## Use cases
 
 * optimal to run as the `systemd` unit that waits for `twisterd` connection and then begins updating promotional messages with each new block found
 * supports multiple [options](Usage#cli-arguments), including `--latency` delay in seconds, which is useful for limiting block generation on powerful machines
