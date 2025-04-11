@@ -64,7 +64,7 @@ WantedBy=multi-user.target
 Apply changes:
 
 * `systemctl daemon-reload` - reload unit configuration
-* `systemctl enable` - start on system boot
+* `systemctl enable twisterad` - start on system boot
 * `systemctl start twisterad` - launch
 * `systemctl status twisterad` - check service status
 
